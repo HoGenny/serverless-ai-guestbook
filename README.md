@@ -1,4 +1,4 @@
-# 📮 university-cloudnative-final-project
+# 📮 Serverless AI 방명록
 
 클라우드 네이티브 수업 **기말 프로젝트**로 진행한 **AWS 서버리스(Serverless) 방명록 웹서비스**입니다.  
 AWS 교재 8장 ‘마이크로 서비스 기반 웹서비스’ 실습을 기반으로 확장 구현했습니다.
@@ -27,7 +27,7 @@ AWS 교재 8장 ‘마이크로 서비스 기반 웹서비스’ 실습을 기�
 ## 📦 프로젝트 구조
 
 ```
-📦university-cloudnative-final-project
+📦serverless-ai-guestbook
  ┣ 📂docs
  ┃ ┗ 📜AWS_architecture.png
  ┣ 📂frontend
